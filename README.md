@@ -15,7 +15,10 @@ This project was designed to explore low-level computer graphics principles by d
 ## Installation & Usage
 Because this engine relies on JavaScript's `getImageData()` to sample local image files, it must be run through a local web server to avoid browser CORS (Cross-Origin Resource Sharing) restrictions.
 
-1. Clone the repository
+**Live demo: https://evjapont-hash.github.io/CubeWorld-Canyon/**
+
+To run locally:
+1. Clone the repository: `git clone https://github.com/evjapont-hash/CubeWorld-Canyon.git`
 2. Open the project folder in VSCode.
 3. Install the **Live Server** extension.
 4. Right-click `index.html` and select **Open with Live Server**.
